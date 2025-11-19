@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcial 1 - García Saulo | Índice</title>
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--text:#e5e7eb;--muted:#9ca3af;--btn:#111827;--btnHover:#1f2937}
+    *{box-sizing:border-box} html,body{height:100%}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial;
+         background:radial-gradient(1200px 800px at 20% 0%, #0b1220 0%, var(--bg) 55%);color:var(--text)}
+    header{display:flex;align-items:center;gap:1rem;padding:1rem 1rem .25rem}
+    header img.logo{width:70px;height:auto;border-radius:10px}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    .hero{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:.5rem}
+    .titles h1{margin:.1rem 0;font-size:clamp(1.3rem,2.2vw + .6rem,2rem)}
+    .titles h2{margin:.1rem 0;color:var(--muted);font-weight:500;font-size:clamp(.95rem,1.2vw + .4rem,1.05rem)}
+    .avatar{width:120px;height:120px;border-radius:14px;border:1px solid rgba(255,255,255,.08);object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .section{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.08);
+             border-radius:16px;padding:1rem;box-shadow:0 8px 30px rgba(0,0,0,.25);margin:1rem 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;width:100%;padding:1.1rem;background:var(--btn);color:var(--text);
+         text-decoration:none;border:1px solid rgba(255,255,255,.08);border-radius:12px;font-weight:800}
+    .btn:hover{background:var(--btnHover);transform:translateY(-1px);border-color:rgba(103,232,249,.6);box-shadow:0 8px 22px rgba(34,211,238,.18)}
+    footer{opacity:.8;text-align:center;padding:1.25rem;color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="logo_utd.png" alt="Logo UTD">
+    <div class="titles">
+      <h1>Índice de Diagramas — Parcial 1</h1>
+      <h2>Saulo García • UTD</h2>
+    </div>
+  </header>
+  <main class="container">
+    <div class="hero">
+      <p>Elige una categoría para navegar a sus subpáginas:</p>
+      <img class="avatar" src="6453.png" alt="Foto de Saulo">
+    </div>
+    <section class="section">
+      <div class="grid">
+        <a class="btn" href="integradora.html">📚 Diagramas de la integradora (UML y Flujo)</a>
+        <a class="btn" href="flujos.html">🔀 Diagramas de flujo (generales)</a>
+        <a class="btn" href="uml.html">🧩 Diagramas UML (generales)</a>
+      </div>
+    </section>
+  </main>
+  <footer>Hecho con 💙 — Todos los enlaces abren en subpáginas organizadas.</footer>
+</body>
+</html>

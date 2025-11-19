@@ -1,0 +1,188 @@
+<mxfile host="65bd71144e">
+    <diagram name="Flujo de Costos e Inversiones" id="ba129b52db01">
+        <mxGraphModel dx="1130" dy="787" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="5297c96ce2d1" value="Inversión Inicial" style="swimlane;childLayout=stackLayout;rounded=1;horizontal=0;startSize=32;html=1;resizeParent=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="10" width="860" height="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="dd72e946ce8e" value="Costos Operativos Mensuales" style="swimlane;childLayout=stackLayout;rounded=1;horizontal=0;startSize=32;html=1;resizeParent=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="560" width="860" height="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="831dd1fff670" value="Inicio (Plan de negocio)" style="ellipse;whiteSpace=wrap;html=1;perimeter=ellipsePerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="99" y="20" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="0f2c0a1bd36c" value="Inventario inicial de carritos (lote mínimo)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="100" width="240" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="32a17bae33db" value="Desarrollo web / plantillas (UI, carrito, checkout)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="100" width="260" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="e32f7469ce2c" value="Hosting + Dominio (1er año)" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="100" width="220" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="f3e7cb82a5fd" value="Marketing de lanzamiento (ads, redes sociales)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="273" width="260" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="cc51dc7ef19b" value="Licencias y pasarela de pago (setup/activación)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="273" width="260" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="fa9b85e6eb36" value="Empaques y material de envío (stock inicial)" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="273" width="210" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="19ca67c6caa8" value="Lanzamiento tienda online" style="shape=document;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="634" y="413" width="220" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="3f1fbf9b0b92" value="Hosting y dominio (mensual/anual prorrateado)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="620" width="240" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="6f71c99aed7e" value="Comisiones pasarela de pago (% por transacción)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="620" width="260" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="3cc1efd029d0" value="Marketing mensual (ads, influencers)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="620" width="160" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="73aa077296a4" value="Empaques y envío (costo variable por pedido)" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="787" width="240" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="b65c9bed1ad8" value="Soporte / Nómina opcional" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="787" width="260" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="446fcc5dc10e" value="Mantenimiento tienda (plugins/SSL)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="787" width="160" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="93bb80ac4848" value="¿Venta realizada?" style="rhombus;whiteSpace=wrap;html=1;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="919" width="180" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="1041c610d6b4" value="Calcular costo variable (producto + envío + comisión)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="928" width="280" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="71705dc91cf8" value="Registrar ingreso y utilidad (Precio - Costos)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="918" width="220" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="b5826ba57208" value="Actualizar inventario" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="313" y="1026" width="220" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="2d3ad9915d08" value="Fin / Ciclo mensual" style="ellipse;whiteSpace=wrap;html=1;perimeter=ellipsePerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="632" y="1048" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="75e743d3e442" style="endArrow=block;rounded=0;" parent="1" source="831dd1fff670" target="0f2c0a1bd36c" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="85a036a1df84" style="endArrow=block;rounded=0;" parent="1" source="0f2c0a1bd36c" target="32a17bae33db" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="fdc4d8ee76fd" style="endArrow=block;rounded=0;entryX=0.114;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="32a17bae33db" target="e32f7469ce2c" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="964750bf2aea" style="endArrow=block;rounded=0;" parent="1" source="e32f7469ce2c" target="f3e7cb82a5fd" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="750" y="220"/>
+                            <mxPoint x="440" y="220"/>
+                            <mxPoint x="190" y="220"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="45477a31d5d5" style="endArrow=block;rounded=0;" parent="1" source="f3e7cb82a5fd" target="cc51dc7ef19b" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="f51915961967" style="endArrow=block;rounded=0;entryX=0.113;entryY=0.538;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="cc51dc7ef19b" target="fa9b85e6eb36" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="cfb6adb51a1b" value="Preparar lanzamiento" style="endArrow=block;rounded=0;" parent="1" source="fa9b85e6eb36" target="19ca67c6caa8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="cd4f2bdb0d18" value="Operación mensual" style="endArrow=block;rounded=0;" parent="1" source="19ca67c6caa8" target="3f1fbf9b0b92" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="744" y="550"/>
+                            <mxPoint x="460" y="550"/>
+                            <mxPoint x="180" y="550"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="901c2f77c262" style="endArrow=block;rounded=0;" parent="1" source="3f1fbf9b0b92" target="6f71c99aed7e" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="9b2134b083ce" style="endArrow=block;rounded=0;" parent="1" source="6f71c99aed7e" target="3cc1efd029d0" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="b66bbccc4297" style="endArrow=block;rounded=0;" parent="1" source="3cc1efd029d0" target="73aa077296a4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720" y="740"/>
+                            <mxPoint x="440" y="740"/>
+                            <mxPoint x="180" y="740"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="64f30f3596df" style="endArrow=block;rounded=0;exitX=0.892;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="73aa077296a4" target="b65c9bed1ad8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="622cc1088e31" style="endArrow=block;rounded=0;" parent="1" source="b65c9bed1ad8" target="446fcc5dc10e" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="93d07f458ce2" style="endArrow=block;rounded=0;" parent="1" source="446fcc5dc10e" target="93bb80ac4848" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720" y="890"/>
+                            <mxPoint x="420" y="890"/>
+                            <mxPoint x="150" y="890"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="103f7e22b5b6" value="Sí" style="endArrow=block;rounded=0;" parent="1" source="93bb80ac4848" target="1041c610d6b4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="ff7a8dd0c98b" style="endArrow=block;rounded=0;" parent="1" source="1041c610d6b4" target="b5826ba57208" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="15c4b1cffaae" style="endArrow=block;rounded=0;" parent="1" source="b5826ba57208" target="71705dc91cf8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="570" y="1060"/>
+                            <mxPoint x="570" y="1010"/>
+                            <mxPoint x="570" y="960"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="0c5a23403968" style="endArrow=block;rounded=0;" parent="1" source="71705dc91cf8" target="2d3ad9915d08" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="8bf8ebbffc86" value="No (continuar esfuerzos)" style="endArrow=block;dashed=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="93bb80ac4848" target="3cc1efd029d0" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="150" y="1120"/>
+                            <mxPoint x="830" y="1120"/>
+                            <mxPoint x="840" y="660"/>
+                        </Array>
+                    </mxGeometry>
+                    <mxPoint as="targetPoint"/>
+                </mxCell>
+                <mxCell id="3" value="Diagrama de flujo de costos e inversiones" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+                    <mxGeometry x="350" y="8" width="250" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

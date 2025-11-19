@@ -1,0 +1,131 @@
+<mxfile host="65bd71144e">
+    <diagram id="diagram-1" name="Casos de uso: Notificaciones y Comunicación (Puesto de Hamburguesas)">
+        <mxGraphModel dx="1130" dy="787" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="sys" value="Puesto de Hamburguesas" style="swimlane;horizontal=0;startSize=30;rounded=1;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="120" width="700" height="610" as="geometry"/>
+                </mxCell>
+                <mxCell id="u0" value="Registrar Pedido en POS" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="50" y="10" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u1" value="Enviar Confirmación de Pedido al Cliente" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="390" y="40" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u2" value="Enviar &#39;Pedido Listo para Recoger&#39;" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="70" y="110" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u3" value="Enviar Recordatorio si no recoge" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="80" y="240" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u4" value="Enviar Alerta de Stock Bajo" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="400" y="140" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u5" value="Enviar Promociones/Ofertas del Día" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="420" y="260" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u6" value="Configurar Preferencias de Notificación del Cliente" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="40" y="340" width="340" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u7" value="Administrar Plantillas de Mensaje" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="410" y="350" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u8" value="Probar Mensaje (test)" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="420" y="440" width="220" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u9" value="Notificar Incidencias del Pedido" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="80" y="420" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u10" value="Actualizar Estado del Pedido" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="40" y="500" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u11" value="Sugerir Pedido Automático al Proveedor" style="ellipse;whiteSpace=wrap;html=1;" parent="sys" vertex="1">
+                    <mxGeometry x="350" y="520" width="320" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="a1" value="Cliente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="180" width="50" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="a2" value="Cajero" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="340" width="50" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="a3" value="Cocinero" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="500" width="50" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="a4" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1045" y="210" width="55" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="a5" value="Sistema de Mensajería" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1042.5" y="390" width="60" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="a6" value="Proveedor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1042.5" y="560" width="60" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua1" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a1" target="u1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua2" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a1" target="u2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua3" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a1" target="u6" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua4" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a2" target="u0" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua5" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a2" target="u10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua6" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a2" target="u9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua7" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a3" target="u10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua8" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a4" target="u5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua9" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a4" target="u7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua10" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a4" target="u4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua11" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a5" target="u1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua12" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a5" target="u2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua13" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a5" target="u5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ua14" value="" style="endArrow=none;dashed=0;html=1;" parent="1" source="a6" target="u11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1" value="&amp;laquo;include&amp;raquo;" style="endArrow=block;dashed=1;html=1;" parent="1" source="u1" target="u0" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2" value="&amp;laquo;include&amp;raquo;" style="endArrow=block;dashed=1;html=1;" parent="1" source="u2" target="u10" edge="1">
+                    <mxGeometry x="-0.0933" y="3" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="r3" value="&amp;laquo;include&amp;raquo;" style="endArrow=block;dashed=1;html=1;" parent="1" source="u7" target="u8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4" value="&amp;laquo;extend&amp;raquo;" style="endArrow=block;dashed=1;html=1;" parent="1" source="u3" target="u2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5" value="&amp;laquo;extend&amp;raquo;" style="endArrow=block;dashed=1;html=1;" parent="1" source="u11" target="u4" edge="1">
+                    <mxGeometry x="0.1247" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="2" value="&lt;p style=&quot;text-align:left;line-height:114%;&quot; class=&quot;MsoNormal&quot;&gt;&lt;b&gt;&lt;i&gt;&lt;u&gt;&lt;span style=&quot;font-family: &amp;quot;Liberation Serif&amp;quot;; font-size: 12pt;&quot;&gt;Diagrama del Módulo de Notificaciones y Comunicación&amp;nbsp;&lt;/span&gt;&lt;/u&gt;&lt;/i&gt;&lt;/b&gt;&lt;span style=&quot;mso-spacerun:&#39;yes&#39;;font-family:&#39;Liberation Serif&#39;;mso-fareast-font-family:&#39;Noto Serif CJK SC&#39;;&lt;br/&gt;mso-bidi-font-family:&#39;Noto Sans Devanagari&#39;;font-size:12.0000pt;mso-font-kerning:1.0000pt;&quot;&gt;&lt;/span&gt;&lt;/p&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="55" width="400" height="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
